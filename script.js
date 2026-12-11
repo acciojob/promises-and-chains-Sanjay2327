@@ -6,11 +6,11 @@ const btn = document.getElementById("btn");
 const promise = () => {  new Promise ((resolve , reject) => {
 	if(age.value > 18 ){
 		setTimeout(() => {
-				resolve (alert("Welcome, . You can vote.")) ;
+				resolve (alert("Welcome, "`${name.value}` " . You can vote.")) ;
 		}, 4000) ;
 	}else {
 		setTimeout(() => {
-				reject (alert("Oh sorry . You aren't old enough.")) ;
+				reject (alert("Oh sorry "`${name.value}` " . You aren't old enough.")) ;
 		}, 4000) ;
 	}
 })
