@@ -20,4 +20,4 @@ const promise = () => {
 
 
 
-btn.addEventListener("click" , promise) ;
+btn.addEventListener("submit" , promise) ;
