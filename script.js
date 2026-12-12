@@ -1,15 +1,15 @@
 //your JS code here. If required.
 const age = document.getElementById("age");
-const name = document.getElementById("name");
+const myname = document.getElementById("name");
 const btn = document.getElementById("btn");
 
 const promise = () => {  new Promise ((resolve , reject) => {
 	
 		setTimeout(() => {
 			if(age.value > 18 ){
-				resolve (alert("Welcome, "`${name.value}` " . You can vote.")) ;
+				resolve (alert("Welcome, "`${myname.value}` " . You can vote.")) ;
 			}else {
-				reject (alert("Oh sorry "`${name.value}` " . You aren't old enough.")) ;
+				reject (alert("Oh sorry "`${myname.value}` " . You aren't old enough.")) ;
 				
 		}, 4000) ;
 	}
