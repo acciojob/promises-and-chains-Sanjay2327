@@ -8,15 +8,16 @@ const promise = () => {
 	
 		setTimeout(() => {
 			if(age.value > 18 ){
-				resolve (alert("Welcome, "`${myname.value}` " . You can vote.")) ;
+				resolve ("Welcome, "`${myname.value}` " . You can vote.") ;
 			}else {
-				reject (alert("Oh sorry "`${myname.value}` " . You aren't old enough.")) ;
+				reject ("Oh sorry "`${myname.value}` " . You aren't old enough.") ;
 			};
 		}, 4000) ;
 })
-	promise.then((data) => console.log(data))  ;
-        .catch((err) => console.log(err))  ;
+	
 };
+promise.then((data) => alert(data))  ;
+        .catch((err) => alert(err))  ;
 
 
 
