@@ -4,13 +4,13 @@ const name = document.getElementById("name");
 const btn = document.getElementById("btn");
 
 const promise = () => {  new Promise ((resolve , reject) => {
-	if(age.value > 18 ){
+	
 		setTimeout(() => {
+			if(age.value > 18 ){
 				resolve (alert("Welcome, "`${name.value}` " . You can vote.")) ;
-		}, 4000) ;
-	}else {
-		setTimeout(() => {
+			}else {
 				reject (alert("Oh sorry "`${name.value}` " . You aren't old enough.")) ;
+				
 		}, 4000) ;
 	}
 })
