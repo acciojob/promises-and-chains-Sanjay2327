@@ -1,4 +1,5 @@
 //your JS code here. If required.
+const form = document.querySelector("form");
 const age = document.getElementById("age");
 const myname = document.getElementById("name");
 const btn = document.getElementById("btn");
@@ -16,10 +17,19 @@ const promise = () => {
     })
 
 };
-promise()
-    .then((data) => alert(data))
-    .catch ((err) => alert(err));
 
 
 
-btn.addEventListener("submit", promise);
+
+form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    if (age.value.trim() === "" || myname.value.trim() === "") {
+        alert("Please enter valid details.")
+        return;
+    }
+    promise()
+        .then((data) => alert(data))
+        .catch((err) => alert(err));
+
+});
